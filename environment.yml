@@ -1,0 +1,37 @@
+name: flood
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  # Rasters and vectors
+  - gdal
+  - libgdal-arrow-parquet
+  - geopandas
+  - pyogrio
+  - pyarrow
+  - pyproj
+  - shapely
+  - geojson
+  # Numbers and tables
+  - numpy
+  - pandas
+  - polars
+  - scipy
+  - numba
+  - networkx
+  # Flows, read from S3
+  - xarray
+  - zarr
+  - netcdf4
+  - s3fs
+  - dask
+  # nencarta's pipeline, logging and settings
+  - pipefunc
+  - requests
+  - rich
+  - tqdm
+  - pyyaml
+  - matplotlib-base
+  # Downloading from S3 at the command line
+  - s5cmd
+  - pip
